@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Before You Click - TrustGuard AI</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div id="site-header"></div>
+
+  <header class="page-header">
+    <div class="container">
+      <h1>Before You <span>Click</span></h1>
+      <p>Take 30 seconds to run through these checks before you click, reply, pay or share anything.</p>
+    </div>
+  </header>
+
+  <section>
+    <div class="container narrow">
+
+      <div class="progress-wrap">
+        <div class="progress-label">
+          <span>Your safety checks</span>
+          <span id="progressText">0 of 8 completed</span>
+        </div>
+        <div class="progress-track"><div class="progress-fill" id="progressFill"></div></div>
+      </div>
+
+      <div class="check-list" id="checkList">
+
+        <label class="check-item">
+          <input type="checkbox" />
+          <div>
+            <h3>1. Verify the sender</h3>
+            <p>Look at the full email address or phone number, not just the display name. Scammers copy names of banks, colleges and companies. If unsure, contact the sender through a number or website you already trust.</p>
+          </div>
+        </label>
+
+        <label class="check-item">
+          <input type="checkbox" />
+          <div>
+            <h3>2. Never share OTPs, PINs or passwords</h3>
+            <p>No genuine bank, delivery service or government office will ask you for an OTP or PIN by message or call. An OTP is a key to your money. Treat it that way.</p>
+          </div>
+        </label>
+
+        <label class="check-item">
+          <input type="checkbox" />
+          <div>
+            <h3>3. Check the website address carefully</h3>
+            <p>Read the web address letter by letter. Look for swapped letters (<strong>rn</strong> instead of <strong>m</strong>), extra words, or odd endings such as <strong>.xyz</strong> or <strong>.top</strong>. A padlock icon alone does not prove a site is safe.</p>
+          </div>
+        </label>
+
+        <label class="check-item">
+          <input type="checkbox" />
+          <div>
+            <h3>4. Avoid clicking unknown links</h3>
+            <p>If a message you didn't expect contains a link, don't tap it. Open the official app or type the website address yourself instead.</p>
+          </div>
+        </label>
+
+        <label class="check-item">
+          <input type="checkbox" />
+          <div>
+            <h3>5. Verify money requests through official channels</h3>
+            <p>If someone asks for money, a refund, a fee or gift cards, even if they seem like a friend or boss, confirm by calling them on a number you already have.</p>
+          </div>
+        </label>
+
+        <label class="check-item">
+          <input type="checkbox" />
+          <div>
+            <h3>6. Be suspicious of urgency and fear</h3>
+            <p>"Account blocked today", "last chance", "you will be arrested". Scammers rush you so you don't think. Slow down. Real organisations give you time.</p>
+          </div>
+        </label>
+
+        <label class="check-item">
+          <input type="checkbox" />
+          <div>
+            <h3>7. If it sounds too good to be true, it is</h3>
+            <p>Surprise prizes, guaranteed high returns and easy work-from-home jobs that ask for a "registration fee" are classic scam patterns.</p>
+          </div>
+        </label>
+
+        <label class="check-item">
+          <input type="checkbox" />
+          <div>
+            <h3>8. Pause before approving any UPI request</h3>
+            <p>Entering your UPI PIN or approving a "collect request" always sends money <em>out</em>. You never need a PIN to receive money.</p>
+          </div>
+        </label>
+
+      </div>
+
+      <div class="alert-box">
+        <h2>What if I already clicked or shared something?</h2>
+        <p>Don't panic. Acting quickly makes a big difference.</p>
+        <ul>
+          <li>Contact your bank right away using the number on your card or in the official app, and ask them to block the card or UPI access if money or details are at risk.</li>
+          <li>Change the password of any account where you entered it, and use a different password for each account.</li>
+          <li>In India, report financial cyber fraud on the national helpline <strong>1930</strong> or at <strong>cybercrime.gov.in</strong> as soon as possible.</li>
+          <li>Tell a trusted family member or friend. Scams work best in secrecy.</li>
+        </ul>
+        <p style="margin-top:12px; font-size:0.9rem; opacity:0.8;">Helpline details can change, so please confirm them on the official portal.</p>
+      </div>
+
+      <div style="text-align:center; margin-top:36px;">
+        <a href="analyze.html" class="btn btn-primary">Analyse a suspicious message</a>
+      </div>
+
+    </div>
+  </section>
+
+  <div id="site-footer"></div>
+  <script src="js/main.js"></script>
+  <script src="js/checklist.js"></script>
+</body>
+</html>

@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Scam Awareness Quiz - TrustGuard AI</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div id="site-header"></div>
+
+  <header class="page-header">
+    <div class="container">
+      <h1>Scam Awareness <span>Quiz</span></h1>
+      <p>Read each message and decide: is it a scam, or does it look genuine? You'll learn why after every answer.</p>
+    </div>
+  </header>
+
+  <section>
+    <div class="container narrow">
+
+      <!-- Screen 1: Start -->
+      <div class="quiz-box" id="startScreen">
+        <h2>Ready to test your instincts?</h2>
+        <p>You'll see 10 realistic messages in a random order. Some are scams and some are genuine. Choose carefully, because real scammers are convincing.</p>
+        <p style="margin-top:10px;">All messages are fictional examples made for learning.</p>
+        <div style="margin-top:22px;">
+          <button class="btn btn-primary" id="startBtn">Start Quiz</button>
+        </div>
+      </div>
+
+      <!-- Screen 2: Question -->
+      <div class="quiz-box hidden" id="quizScreen">
+        <div class="quiz-progress-text">
+          <span id="qCount">Question 1 of 10</span>
+          <span id="qScore">Score: 0</span>
+        </div>
+        <div class="progress-track"><div class="progress-fill" id="qBar" style="background:var(--amber);"></div></div>
+
+        <div class="msg-card">
+          <div class="msg-channel" id="qChannel"></div>
+          <div class="msg-text" id="qText"></div>
+        </div>
+
+        <div class="answer-btns">
+          <button class="btn btn-scam" id="btnScam">&#9888; Suspicious / Scam</button>
+          <button class="btn btn-genuine" id="btnGenuine">&#10003; Looks Genuine</button>
+        </div>
+
+        <div class="feedback hidden" id="feedback">
+          <h3 id="fbTitle"></h3>
+          <p id="fbExplain"></p>
+          <ul id="fbFlags"></ul>
+          <button class="btn btn-primary" id="nextBtn">Next</button>
+        </div>
+      </div>
+
+      <!-- Screen 3: Result -->
+      <div class="quiz-box hidden" id="resultScreen">
+        <h2 style="text-align:center;">Your result</h2>
+        <div class="score-big" id="finalScore"></div>
+        <p class="score-msg" id="finalMsg"></p>
+        <div class="chart-wrap"><canvas id="scoreChart"></canvas></div>
+        <div class="result-actions">
+          <button class="btn btn-primary" id="retryBtn">Try Again</button>
+          <a href="before-you-click.html" class="btn btn-dark">Read the Safety Checklist</a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <div id="site-footer"></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/quiz.js"></script>
+</body>
+</html>

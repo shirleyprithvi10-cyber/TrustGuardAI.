@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Analysis Report - TrustGuard AI</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div id="site-header"></div>
+
+  <header class="page-header">
+    <div class="container">
+      <h1>AI Analysis <span>Report</span></h1>
+      <p>Your result, the warning signs we found, and what to do next.</p>
+    </div>
+  </header>
+
+  <section>
+    <div class="container report-wrap">
+
+      <!-- Shown when there is no report yet -->
+      <div class="quiz-box hidden" id="emptyState">
+        <h2>No report to show yet</h2>
+        <p>Analyse a message or check a URL first, and your report will appear here.</p>
+        <div class="tool-actions">
+          <a href="analyze.html" class="btn btn-primary">Analyse a Message</a>
+          <a href="url-checker.html" class="btn btn-dark">Check a URL</a>
+        </div>
+      </div>
+
+      <!-- Shown when a report exists -->
+      <div class="hidden" id="reportView">
+
+        <div class="report-summary">
+          <div class="gauge-card">
+            <div class="gauge">
+              <canvas id="gaugeChart"></canvas>
+              <div class="gauge-num" id="gaugeNum"></div>
+            </div>
+            <p class="gauge-caption">Warning-sign score (0 to 100). It reflects how many warning signs were found and how strong they are. It is not the probability of a scam.</p>
+          </div>
+
+          <div class="summary-card">
+            <span id="riskBadge" class="risk-badge lg"></span>
+            <h2 id="summaryText"></h2>
+            <dl class="facts">
+              <dt>Possible category</dt><dd id="categoryText"></dd>
+              <dt>What was checked</dt><dd id="typeText"></dd>
+              <dt>Analysis method</dt><dd id="engineText"></dd>
+            </dl>
+          </div>
+        </div>
+
+        <div class="report-block">
+          <h2 id="inputTitle"></h2>
+          <div id="inputBox" class="input-box"></div>
+        </div>
+
+        <div class="report-block">
+          <h2>Warning signs found</h2>
+          <p id="noSigns" class="hidden">No specific warning signs were found by our rules. That does not mean the content is verified or safe.</p>
+          <div id="signsList" class="signs"></div>
+        </div>
+
+        <div class="report-block">
+          <h2>What you should do</h2>
+          <ul id="recoList" class="reco"></ul>
+        </div>
+
+        <div class="notice report-block">
+          <strong>How sure can we be?</strong> TrustGuard AI estimates risk from patterns it can see. It cannot
+          confirm who really sent a message or whether a website is genuine. Even a Low result is not
+          verification. Confirm anything involving money, passwords or personal details through an official channel.
+        </div>
+
+        <div class="report-block">
+          <h2>Limitations of this check</h2>
+          <ul id="limitList" class="limit-list"></ul>
+        </div>
+
+        <div class="report-block">
+          <h2>How your data was handled</h2>
+          <p id="privacyText"></p>
+        </div>
+
+        <div class="tool-actions" id="actionRow">
+          <a href="analyze.html" class="btn btn-primary" id="againBtn">Analyse another</a>
+          <a href="before-you-click.html" class="btn btn-dark">Before You Click checklist</a>
+          <button type="button" class="btn btn-dark" id="clearReportBtn">Clear report</button>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <div id="site-footer"></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/report.js"></script>
+</body>
+</html>

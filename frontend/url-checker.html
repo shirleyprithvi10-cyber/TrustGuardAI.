@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>URL Safety Checker - TrustGuard AI</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div id="site-header"></div>
+
+  <header class="page-header">
+    <div class="container">
+      <h1>URL Safety <span>Checker</span></h1>
+      <p>Paste a link you're unsure about. We inspect the address itself. We never open the link for you.</p>
+    </div>
+  </header>
+
+  <section>
+    <div class="container narrow">
+
+      <div class="demo-banner" id="modeBanner"></div>
+
+      <div class="tool-box">
+        <label class="field-label" for="urlInput">Web address (URL)</label>
+        <input type="text" id="urlInput" class="tg-input" maxlength="2000"
+               placeholder="e.g. http://amaz0n-login.xyz/verify" autocomplete="off" spellcheck="false" />
+
+        <div class="sample-row">
+          <span class="lbl">Try a sample:</span>
+          <button type="button" class="chip-btn" data-sample="http://amaz0n-login.xyz/verify">Look-alike shop</button>
+          <button type="button" class="chip-btn" data-sample="https://sbi-kyc-update.xyz/login">Fake bank page</button>
+          <button type="button" class="chip-btn" data-sample="https://bit.ly/3xYz">Shortened link</button>
+          <button type="button" class="chip-btn" data-sample="https://www.amazon.in">Real website</button>
+        </div>
+
+        <div class="tool-actions">
+          <button type="button" class="btn btn-primary" id="checkBtn">Check URL</button>
+          <button type="button" class="btn btn-dark" id="clearBtn">Clear</button>
+        </div>
+
+        <div id="errorBox" class="error-box hidden" role="alert"></div>
+
+        <div class="privacy-note">
+          <strong>Safe by design.</strong> TrustGuard AI only reads the <em>text</em> of the address. It never
+          visits the page, and the address is never turned into a clickable link in the results.
+          Currently no threat-intelligence database is connected, so known malicious websites cannot be
+          recognised by reputation. This check looks for suspicious patterns only.
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <div id="site-footer"></div>
+
+  <script src="js/main.js"></script>
+  <script src="js/demo-engine.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/url-checker.js"></script>
+</body>
+</html>
